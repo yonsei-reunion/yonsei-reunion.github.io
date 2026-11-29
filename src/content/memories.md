@@ -67,14 +67,14 @@ og-image: og-memories.jpg
 
 1997년 5월의 신촌캠퍼스를 정문에서 백양로를 따라 걸어 볼 수 있는 3D 산책 게임입니다. 중앙도서관, 학생회관, 노천극장, 언더우드관 등을 돌아보며 그 시절 사진과 이야기가 담긴 '추억 카드'를 열고 스탬프를 모을 수 있습니다.
 
-* 4월 벚꽃, 5월 신록, 10월 은행잎 중 계절을 고를 수 있고, 10월에는 연고전 응원 현수막이 걸립니다.
+* 4월 벚꽃, 5월 신록, 9월 연고전, 10월 은행잎 중 계절을 고를 수 있고, 9월에는 연고전 응원 현수막이 걸립니다.
 * 하늘에서 내려다보는 '캠퍼스 둘러보기(버드 아이뷰)'를 지원합니다.
 * PC에서는 방향키(또는 W·A·S·D)로 걷고, 모바일에서는 화면의 조이스틱으로 움직입니다.
 
 <div class="memory-gallery">
 <figure><img src="memory-campus1997-1.jpg" alt="1997년 5월 백양로를 내려다본 실제 사진" width="1388" height="884" loading="lazy"><figcaption>1997년 5월 백양로를 내려다본 실제 사진</figcaption></figure>
 <figure><img src="memory-campus1997-2.jpg" alt="같은 시점에서 본 버드 아이뷰" width="1173" height="747" loading="lazy"><figcaption>같은 시점에서 본 버드 아이뷰</figcaption></figure>
-<figure><img src="memory-campus1997-3.jpg" alt="연고전 현수막이 걸린 10월 백양로 산책" width="1388" height="747" loading="lazy"><figcaption>연고전 현수막이 걸린 10월 백양로 산책</figcaption></figure>
+<figure><img src="memory-campus1997-3.jpg" alt="연고전 현수막이 걸린 9월 백양로 산책" width="1388" height="747" loading="lazy"><figcaption>연고전 현수막이 걸린 9월 백양로 산책</figcaption></figure>
 <figure><img src="memory-campus1997-4.jpg" alt="언더우드관 전경" width="1388" height="747" loading="lazy"><figcaption>언더우드관 전경</figcaption></figure>
 </div>
 
