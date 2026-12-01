@@ -3,14 +3,14 @@ description: "PC통신 게시판의 97학년도 모집요강, 신문에 실린 �
 og-image: og-memories.jpg
 ---
 
-# 1997 시간 여행
+# 시간 여행
 
 그 시절을 다시 만나볼 수 있는 네 곳을 소개합니다.
 
 * PC통신 게시판에 올라온 모집 요강 : <a href="http://atdt.benelog.net/" target="_blank">http://atdt.benelog.net/</a>
 * 신문에 실린 합격자 명단 : <a href="https://yonsei-unions-archive.vercel.app/" target="_blank">https://yonsei-unions-archive.vercel.app/</a>
 * 신촌 캠퍼스 산책 : <a href="https://yonsei-1997.benelog.net/" target="_blank">https://yonsei-1997.benelog.net/</a>
-* 2000년대 초 신촌·서울 사진 (이중윤 동문 제작) : <a href="https://cvcatullus.github.io/yonsei-seoul/" target="_blank">https://cvcatullus.github.io/yonsei-seoul/</a>
+* 2000년대 초 신촌·서울 사진 : <a href="https://cvcatullus.github.io/yonsei-seoul/" target="_blank">https://cvcatullus.github.io/yonsei-seoul/</a>
 
 ## 1. 1997년 모집요강
 
