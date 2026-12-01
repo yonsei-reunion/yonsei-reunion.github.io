@@ -1,5 +1,5 @@
 ---
-description: "PC통신 게시판의 97학년도 모집요강, 신문에 실린 합격자 명단, 1997년 신촌 캠퍼스 산책, 2000년대 초 신촌·서울 사진까지. 그 시절을 다시 만나볼 수 있는 네 곳을 소개합니다."
+description: "PC통신 게시판의 97학년도 모집요강, 신문에 실린 합격자 명단, 1997년 신촌 캠퍼스 게임, 2000년대 초 신촌·서울 사진까지. 그 시절을 다시 만나볼 수 있는 네 곳을 소개합니다."
 og-image: og-memories.jpg
 ---
 
@@ -9,7 +9,7 @@ og-image: og-memories.jpg
 
 * PC통신 게시판에 올라온 모집 요강 : <a href="http://atdt.benelog.net/" target="_blank">http://atdt.benelog.net/</a>
 * 신문에 실린 합격자 명단 : <a href="https://yonsei-unions-archive.vercel.app/" target="_blank">https://yonsei-unions-archive.vercel.app/</a>
-* 신촌 캠퍼스 산책 : <a href="https://yonsei-1997.benelog.net/" target="_blank">https://yonsei-1997.benelog.net/</a>
+* 신촌 캠퍼스 게임 : <a href="https://yonsei-1997.benelog.net/" target="_blank">https://yonsei-1997.benelog.net/</a>
 * 2000년대 초 신촌·서울 사진 : <a href="https://cvcatullus.github.io/yonsei-seoul/" target="_blank">https://cvcatullus.github.io/yonsei-seoul/</a>
 
 ## 1. 1997년 모집요강
@@ -64,7 +64,7 @@ og-image: og-memories.jpg
 
 <p class="site-button-wrap"><a class="site-button" href="https://yonsei-unions-archive.vercel.app/" target="_blank">사이트 열기<span class="site-button-url">yonsei-unions-archive.vercel.app</span></a></p>
 
-## 3. 1997년 신촌 캠퍼스 산책
+## 3. 1997년 신촌 캠퍼스 게임
 
 1997년 5월의 신촌캠퍼스를 정문에서 백양로를 따라 걸어 볼 수 있는 3D 산책 게임입니다. 중앙도서관, 학생회관, 노천극장, 언더우드관 등을 돌아보며 그 시절 사진과 이야기가 담긴 '추억 카드'를 열고 스탬프를 모을 수 있습니다.
 

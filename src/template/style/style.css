@@ -354,7 +354,7 @@ body {
     border-radius: 4px;
 }
 
-/* 캠퍼스 산책 캡처: 비율이 같은 사진끼리 한 줄에 놓이는 2열 갤러리 */
+/* 캠퍼스 게임 캡처: 비율이 같은 사진끼리 한 줄에 놓이는 2열 갤러리 */
 .memory-gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
