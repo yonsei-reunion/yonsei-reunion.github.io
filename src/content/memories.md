@@ -1,15 +1,16 @@
 ---
-description: "PC통신 게시판의 97학년도 모집요강, 신문에 실린 합격자 명단, 1997년 신촌 캠퍼스 산책까지. 그 시절을 다시 만나볼 수 있는 세 곳을 소개합니다."
+description: "PC통신 게시판의 97학년도 모집요강, 신문에 실린 합격자 명단, 1997년 신촌 캠퍼스 산책, 2000년대 초 신촌·서울 사진까지. 그 시절을 다시 만나볼 수 있는 네 곳을 소개합니다."
 og-image: og-memories.jpg
 ---
 
 # 1997 시간 여행
 
-그 시절을 다시 만나볼 수 있는 세 곳을 소개합니다.
+그 시절을 다시 만나볼 수 있는 네 곳을 소개합니다.
 
 * PC통신 게시판에 올라온 모집 요강 : <a href="http://atdt.benelog.net/" target="_blank">http://atdt.benelog.net/</a>
 * 신문에 실린 합격자 명단 : <a href="https://yonsei-unions-archive.vercel.app/" target="_blank">https://yonsei-unions-archive.vercel.app/</a>
 * 신촌 캠퍼스 산책 : <a href="https://yonsei-1997.benelog.net/" target="_blank">https://yonsei-1997.benelog.net/</a>
+* 2000년대 초 신촌·서울 사진 (이중윤 동문 제작) : <a href="https://cvcatullus.github.io/yonsei-seoul/" target="_blank">https://cvcatullus.github.io/yonsei-seoul/</a>
 
 ## 1. 1997년 모집요강
 
@@ -80,3 +81,18 @@ og-image: og-memories.jpg
 
 <p class="site-button-wrap"><a class="site-button" href="https://yonsei-1997.benelog.net/" target="_blank">사이트 열기<span class="site-button-url">yonsei-1997.benelog.net</span></a></p>
 
+## 4. 2000년대 초 신촌·서울 사진
+
+이중윤 동문이 사진을 모으고 정리해 직접 만든 갤러리입니다. 2000년대 초의 연세대 캠퍼스와 신촌, 서울 곳곳을 담은 사진 138장을 연도별로 볼 수 있습니다.
+
+* 중앙도서관, 언더우드관, 노천극장, 청송대 같은 캠퍼스 풍경부터 신촌역, 명동, 덕수궁 돌담길, 코엑스몰, 춘천행 무궁화호까지 담겨 있습니다.
+* 검색창에 '신촌', '코엑스', '중도'처럼 파일명에 들어간 낱말을 입력해 찾을 수 있고, 날짜순이나 파일명순으로 정렬할 수 있습니다.
+* 사진을 누르면 크게 열리고, 좌우 화살표로 앞뒤 사진을 넘겨 볼 수 있습니다.
+* 사진은 한 장씩 내려받거나 '전체 다운로드'로 한꺼번에 받을 수 있습니다.
+
+<div class="memory-gallery">
+<figure><img src="memory-seoul-1.jpg" alt="연도별로 사진이 놓인 갤러리 첫 화면" width="1388" height="747" loading="lazy"><figcaption>연도별로 사진이 놓인 갤러리 첫 화면</figcaption></figure>
+<figure><img src="memory-seoul-2.jpg" alt="사진을 눌러 크게 연 화면" width="1388" height="747" loading="lazy"><figcaption>사진을 눌러 크게 연 화면</figcaption></figure>
+</div>
+
+<p class="site-button-wrap"><a class="site-button" href="https://cvcatullus.github.io/yonsei-seoul/" target="_blank">사이트 열기<span class="site-button-url">cvcatullus.github.io/yonsei-seoul</span></a></p>
