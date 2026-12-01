@@ -83,7 +83,7 @@ def main():
     d.text((76 * S, 318 * S), "시간 여행", font=font("Bold", 84), fill="white")
     sub = font("Regular", 25)
     d.text((80 * S, 470 * S), "PC통신 모집요강 · 합격자 명단", font=sub, fill=TEXT_SUB)
-    d.text((80 * S, 510 * S), "캠퍼스 게임 · 2000년대 신촌 사진", font=sub, fill=TEXT_SUB)
+    d.text((80 * S, 510 * S), "캠퍼스 게임 · 2000년대 초 신촌·서울 사진", font=sub, fill=TEXT_SUB)
 
     # 뒤에 붙인 카드가 앞에 온다
     card(im, CONTENT / "memory-atdt-4.jpg", (230, 13, 1180, 560), 585, 48, 360)
