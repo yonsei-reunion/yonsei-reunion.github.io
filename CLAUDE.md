@@ -9,6 +9,7 @@ A static website for Yonsei University alumni anthology (연세대학교 졸업�
 ## Build & Deploy
 
 - **Build**: `./build.sh` — converts `src/content/*.md` to `public/*.html` using pandoc. Requires `pandoc` installed.
+- **Link-preview image for memories.md**: `python3 scripts/og-memories/make_og_memories.py` regenerates `src/content/og-memories.jpg` (needs Pillow and Noto Sans CJK). Rerun it when the sites on that page change.
 - **Deploy**: pushing to `main` triggers `.github/workflows/deploy.yml`, which runs `./build.sh` and deploys `public/` to GitHub Pages. The GitHub repo is `yonsei-reunion/yonsei-reunion.github.io`.
 
 ## Architecture
